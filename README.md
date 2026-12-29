@@ -4,7 +4,7 @@
 **xLostDev/xLostDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub ahdiyuahdsiydsudbsbgdsihgdfisdghiyuasbgdiytasgbdyiatadahbusadhbsdabsbsdabsdobshdhobadhobsdhbosdab 
 -->
 
-<h1 align="center"><b>Hi , I'm LostDev </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center"><b>Hola , Soy LostDev o mi nombre real ( Jose Peña) </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 
 <img width="1195" height="396" alt="Image" src="https://github.com/user-attachments/assets/7f547cf4-4e63-4f4d-935f-4240b3f25e24" />
