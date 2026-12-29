@@ -28,11 +28,11 @@
 <br>
 
 - estudiante de análisis y desarrollo de software
-- Un apasionado desarrollador back-end
-- Cuento con cursos de: PHP, PYTHON, MYSQL
-- Actualmente aprendiendo Desarrollo back-end por mi cuenta
+- sigo estudiando independiente para cada día aprender algo nuevo
+- Un apasionado desarrollador
+- Cuento con cursos de: PHP, PYTHON, MYSQL y aprendiendo HTML, JAVA, JAVASCRIPT
 - Actualmente aprendiendo ingles 
-- Actualmente estoy abierto a una pasantía o una nueva oportunidad laboral [my resume](https://read.cv/0xabdulkhalid)
+- Actualmente estoy abierto a una pasantía o una nueva oportunidad laboral [my resume]
 
 <br><br>
 
